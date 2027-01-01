@@ -132,8 +132,7 @@ The store lists interfaces from the
 2. Open a pull request with those three files. A maintainer reviews it.
 
 **An update needs no pull request.** Release it, and the registry finds it within about an hour,
-checks it and lists it. A community interface's release waits 24 hours first; to withdraw one
-that's waiting, delete it or mark it a prerelease. A maintainer looks first if its name or license
+checks it and lists it. Prereleases aren't listed. A maintainer looks first if its name or license
 changed, if it asks for control when it asked to listen, if the repository changed hands, or if a
 check fails.
 
