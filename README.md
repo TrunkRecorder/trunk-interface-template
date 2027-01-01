@@ -127,13 +127,18 @@ The store lists interfaces from the
    ./add-release https://github.com/you/your-interface v0.1.0
    ./check interfaces/your-interface.json
    ```
-   `add-release` writes `interfaces/<id>.json` from your release, and `check` downloads it and
-   checks it.
-2. Open a pull request. A maintainer reviews it.
+   `add-release` writes `interfaces/<id>.json` from your release, adds your repository to
+   `approved.json` and rebuilds `index.json`. `check` downloads the release and checks it.
+2. Open a pull request with those three files. A maintainer reviews it.
 
-To release an update, do the same with the new tag. The registry's
-[README](https://github.com/TrunkRecorder/interfaces#readme) says what the checks and the
-review look at.
+**An update needs no pull request.** Release it, and the registry finds it within about an hour,
+checks it and lists it. A community interface's release waits 24 hours first; to withdraw one
+that's waiting, delete it or mark it a prerelease. A maintainer looks first if its name or license
+changed, if it asks for control when it asked to listen, if the repository changed hands, or if a
+check fails.
+
+The registry's [README](https://github.com/TrunkRecorder/interfaces#readme) says what the checks
+and the review look at.
 
 ## License
 
